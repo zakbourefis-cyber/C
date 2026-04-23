@@ -1,0 +1,1 @@
+Tournoi lireTournoi(const char *nomFichier)
